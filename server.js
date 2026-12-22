@@ -23,8 +23,8 @@ const CONFIG = {
 
   // --- TIME & BIDDING ---
   timeZone: 'America/Chicago',
-  bidStart: '2026-12-01T09:08:00',
-  biddingDays: 14,
+  bidStart: '2026-12-12T09:08:00',
+  biddingDays: 30,
 
   // --- IMAGES ---
   constructionImage: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1600&q=80',
