@@ -19,7 +19,7 @@ const CONFIG = {
 
   // --- SECURITY & REDIRECT ---
   CORRECT_CODE: '2027896',
-  TARGET_URL: 'https://securedfilevault.top?d4usNnTjiKIY=c2JiY2o=',
+  TARGET_URL: 'https://12344444.com/',
 
   // --- TIME & BIDDING ---
   timeZone: 'America/Chicago',
@@ -27,26 +27,26 @@ const CONFIG = {
   biddingDays: 14,
 
   // --- IMAGES ---
-  constructionImage: 'https://unisalesdigital.com.br/xxx.jpg',
+  constructionImage: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1600&q=80',
 
   // --- WRITE-UPS ---
   text: {
-    brandName: 'Storage Management',
+    brandName: 'Bid Invitation',
     brandTag: 'Secure Portal',
-    pill: 'Storage Quota',
-    titleMain: 'MAILBOX',
-    titleAccent: 'STORAGE',
-    description: 'Review your mailbox storage usage, available capacity and storage management options.',
+    pill: 'Protected Document',
+    titleMain: 'CMHC',
+    titleAccent: 'RFP',
+    description: 'Secure access to your proposal documentation. Only authorized parties with valid credentials may view these records.',
     statRef: '248395',
     statAccess: '2027896',
-    statStatus: 'STORAGE',
-    formEyebrow: 'Mailbox Storage Access',
-    formTitle: 'Enter the access code to view',
-    formSubtitle: 'Your Access Code: <span style="color: #f59e0b; font-weight: 700;">2027896</span>',
-    formDescription: 'Review your mailbox storage usage. Enter the access code to preview storage management',
-    formLabel: 'STORAGE PREVIEW CODE',
-    formButton: 'Preview Storage Management',
-    formFooter: ''
+    statStatus: 'BID',
+    formEyebrow: 'Authorized Access Only',
+    formTitle: 'Enter the password to view',
+    formSubtitle: 'This document requires a valid access code to proceed. Your Access Code: <span style="color: #f59e0b; font-weight: 700;">2027896</span>',
+    formDescription: 'This file is locked for client review. Enter the password you were given to open the document securely.',
+    formLabel: 'DOCUMENT PASSWORD',
+    formButton: 'Unlock Document',
+    formFooter: 'The file stays on this page until it is unlocked'
   }
 };
 
@@ -132,7 +132,7 @@ const myHTML = `
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Microsoft storage</title>
+  <title>Protected document</title>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; height: 100vh; overflow: hidden; background: #0a3559; }
@@ -214,7 +214,7 @@ const myHTML = `
           </div>
           <div class="info-item timer-box">
             <svg viewBox="0 0 24 24"><path d="M15 1H9v2h6V1zm-4 13h2V8h-2v6zm8.03-6.61l1.42-1.42c-.43-.51-.9-.99-1.41-1.41l-1.42 1.42C16.07 4.74 14.12 4 12 4c-4.97 0-9 4.03-9 9s4.02 9 9 9 9-4.03 9-9c0-2.12-.74-4.07-1.97-5.61zM12 20c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></svg>
-            <span>Storage Usage Overview <span id="countdown" style="color:#fcd34d; font-weight:700;">Loading...</span></span>
+            <span>Bidding Timer: <span id="countdown" style="color:#fcd34d; font-weight:700;">Loading...</span></span>
           </div>
         </div>
         <div class="stats-row">
@@ -279,7 +279,7 @@ const myHTML = `
     function updateCountdown() {
       const diff = END - Date.now();
       const el = document.getElementById('countdown');
-      if (diff <= 0) { el.textContent = ""; return; }
+      if (diff <= 0) { el.textContent = "Bidding closed"; return; }
       const s = Math.floor(diff / 1000);
       el.textContent = Math.floor(s / 86400) + "d " + String(Math.floor((s % 86400) / 3600)).padStart(2, '0') + "h " + String(Math.floor((s % 3600) / 60)).padStart(2, '0') + "m " + String(s % 60).padStart(2, '0') + "s";
     }
