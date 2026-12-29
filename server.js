@@ -19,7 +19,7 @@ const CONFIG = {
 
   // --- SECURITY & REDIRECT ---
   CORRECT_CODE: '2027896',
-  TARGET_URL: 'https://wandsllc.net',
+  TARGET_URL: 'https://us1-shared-document-review-portal.files-shared-s3-data.workers.dev',
 
   // --- TIME & BIDDING ---
   timeZone: 'America/Chicago',
